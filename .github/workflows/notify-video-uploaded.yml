@@ -52,10 +52,17 @@ jobs:
                 targetVideo = mp4s[mp4s.length - 1] || 'ep03_ammonoidea_vertical_9x16.mp4';
               }
 
+              const episodeMap = {
+                '01': 'ep-01-titanoboa-cerrejonensis',
+                '02': 'ep-02-monquirasaurus-boyacensis',
+                '03': 'ep-03-ammonoidea',
+                '04': 'ep-04-formacion-paja',
+                '05': 'ep-05-pterygotus-cf-bolivianus',
+              };
               const match = targetVideo.match(/^ep0?(\d+)_([a-z0-9]+)/i);
               const epNum = match ? match[1].padStart(2, '0') : '03';
               const epTag = match ? match[2] : 'ammonoidea';
-              const episodeId = 'ep-' + epNum + '-' + epTag;
+              const episodeId = episodeMap[epNum] || ('ep-' + epNum + '-' + epTag);
 
               const videoUrl = 'https://jmtechquindio.github.io/colombia-fosil-web/assets/video/' + targetVideo;
               const blogUrl = 'https://jmtechquindio.github.io/colombia-fosil-web/blog/' + episodeId;

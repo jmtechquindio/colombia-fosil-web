@@ -1221,6 +1221,99 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: 'ep-05-pterygotus-cf-bolivianus',
+    title: 'Pterygotus cf. P. bolivianus: el primer euriptérido descrito en Colombia (Formación Cuche, Boyacá)',
+    seoTitle: 'Pterygotus cf. P. bolivianus en Boyacá · Formación Cuche | COLOMBIA FÓSIL',
+    metaDescription:
+      'Primer registro de euriptérido descrito para Colombia (SGC-MGJRG.2018.I.5) en la Formación Cuche, Devónico Tardío de Boyacá, por Olive et al. (2019).',
+    keywords: [
+      'Pterygotus',
+      'Pterygotus bolivianus',
+      'euriptérido Colombia',
+      'Formación Cuche',
+      'Devónico Boyacá',
+      'SGC-MGJRG.2018.I.5',
+    ],
+    category: 'Paleontología',
+    statusBadge: 'Registro verificado',
+    publishedAt: '2026-11-28',
+    readingTime: '4 min de lectura',
+    period: 'Devónico Tardío (Frasniano)',
+    region: 'Tunguaquita, Macizo de Floresta (Boyacá)',
+    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+    coverAlt: 'Reconstrucción artística contextual del género Pterygotus en ambiente acuático paleozoico (recurso contextual)',
+    coverCredit: 'Paleobiome (CC0 · Wikimedia Commons · Recurso contextual)',
+    videoUrl: '/assets/video/ep05_pterygotus_vertical_9x16.mp4',
+    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+    videoDuration: '24 s',
+    videoNote:
+      'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos contextuales con licencia abierta (CC0 y CC BY-SA 4.0) debidamente rotulados; el ejemplar colombiano SGC-MGJRG.2018.I.5 es un fragmento de ramus de quelícera.',
+    excerpt:
+      'Un fragmento de quelícera hallado en la Formación Cuche (Boyacá) y catalogado como SGC-MGJRG.2018.I.5 representa el primer euriptérido descrito oficialmente para Colombia.',
+    factsSummary: [
+      { label: 'Taxón (con calificador abierto)', value: 'Pterygotus cf. P. bolivianus' },
+      { label: 'Unidad estratigráfica', value: 'Formación Cuche (Macizo de Floresta, Boyacá)' },
+      { label: 'Edad geológica', value: 'Devónico Tardío (Frasniano)' },
+      { label: 'Ejemplar de referencia', value: 'SGC-MGJRG.2018.I.5 (fragmento de ramus de quelícera)' },
+      { label: 'Repositorio', value: 'Museo Geológico Nacional José Royo y Gómez (SGC)' },
+      { label: 'Publicación primaria', value: 'Olive et al. (2019), Journal of Vertebrate Paleontology' },
+    ],
+    sections: [
+      {
+        heading: 'El primer euriptérido descrito en el registro fósil de Colombia',
+        paragraphs: [
+          'En 2019, Sébastien Olive y colaboradores describieron el primer euriptérido oficial para Colombia a partir de un fragmento de ramus de quelícera recolectado en la localidad de Tunguaquita, dentro de la Formación Cuche en el Macizo de Floresta (Boyacá).',
+          'El espécimen, catalogado bajo el número SGC-MGJRG.2018.I.5 en el Museo Geológico Nacional José Royo y Gómez del Servicio Geológico Colombiano, proviene de estratos asignados al Frasniano (Devónico Tardío).',
+        ],
+      },
+      {
+        heading: 'Cautela taxonómica: qué significa el calificador "cf."',
+        paragraphs: [
+          'Aunque popularmente a los euriptéridos se les llama «escorpiones marinos», el estudio asignó el material colombiano con el calificador abierto Pterygotus cf. P. bolivianus, indicando afinidad comparativa pero sin cerrar una determinación específica definitiva sobre un único fragmento de quelícera.',
+          'Por rigor científico, no se debe afirmar un tamaño corporal gigante exacto para el individuo de Boyacá sin base anatómica más completa, ni presentar ilustraciones contextuales del género como si fueran fotografías directas del fósil colombiano.',
+        ],
+      },
+    ],
+    evidenceGallery: [
+      {
+        url: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+        caption: 'Reconstrucción artística contextual del género Pterygotus (no corresponde al ejemplar colombiano SGC-MGJRG.2018.I.5).',
+        credit: 'Paleobiome (CC0 · Wikimedia Commons)',
+      },
+      {
+        url: 'https://upload.wikimedia.org/wikipedia/commons/5/5b/20201227_Pterygotus_anglicus.png',
+        caption: 'Reconstrucción comparativa de Pterygotus anglicus usada como referencia morfológica de quelíceras (recurso contextual).',
+        credit: 'Junnn11 (CC BY-SA 4.0 · Wikimedia Commons)',
+      },
+    ],
+    faq: [
+      {
+        question: '¿Qué parte del animal se encontró en Boyacá?',
+        answer:
+          'Un fragmento del ramus de una quelícera (apéndice prensil anterior), catalogado como SGC-MGJRG.2018.I.5 en el Museo Geológico Nacional José Royo y Gómez (SGC).',
+      },
+      {
+        question: '¿Por qué lleva "cf." en Pterygotus cf. P. bolivianus?',
+        answer:
+          'El calificador latino "cf." (confer) indica que el ejemplar se compara con Pterygotus bolivianus, pero la evidencia fragmentaria exige cautela y no permite confirmar la especie de forma cerrada.',
+      },
+    ],
+    sources: [
+      {
+        label: 'Olive, S. et al. (2019). New insights into Late Devonian vertebrates and associated fauna from the Cuche Formation (Floresta Massif, Colombia). Journal of Vertebrate Paleontology, 39(3): e1620247.',
+        url: 'https://doi.org/10.1080/02724634.2019.1620247',
+      },
+      {
+        label: 'Mojica, J. & Villarroel, C. (1984). Contribución al conocimiento de las unidades paleozoicas del área de Floresta. Geología Colombiana, 13, 55–79.',
+        url: 'https://revistas.unal.edu.co/index.php/geocol',
+      },
+      {
+        label: 'Janvier, P. & Villarroel, C. (2000). Devonian vertebrates from Colombia. Palaeontology.',
+        url: 'https://www.palass.org/publications/palaeontology-journal',
+      },
+    ],
+  },
 ];
 
 export const blogPipelineQueue = [
@@ -1228,11 +1321,6 @@ export const blogPipelineQueue = [
     title: 'Purussaurus neivensis en La Venta (Huila)',
     status: 'En revisión científica',
     note: 'Cotejando holotipo USNM 10889 (Mook, 1941), ejemplares UCMP y fotografía verificada de espécimen colombiano.',
-  },
-  {
-    title: 'Pterygotus cf. P. bolivianus en Boyacá',
-    status: 'En revisión científica',
-    note: 'Cotejando ejemplar SGC-MGJRG.2018.I.5 (Olive et al., 2019) y gestión de imagen autorizada del Museo Geológico Nacional.',
   },
   {
     title: 'Pterosaurios de la Formación Rosablanca (Zapatoca)',
