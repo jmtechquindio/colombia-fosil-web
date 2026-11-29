@@ -1314,6 +1314,85 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: 'ep-06-pterosauria-rosablanca',
+    title: 'Pterosaurios del Cretácico Inferior de Colombia: los hallazgos de Zapatoca (Formación Rosablanca)',
+    seoTitle: 'Pterosaurios en Zapatoca · Formación Rosablanca | COLOMBIA FÓSIL',
+    metaDescription:
+      'Primer registro oficial de pterosaurios en Colombia (UR-CP-0002 y UR-CP-0003) en la Formación Rosablanca, Valanginiano de Santander, por Cadena, Unwin & Martill (2020).',
+    keywords: [
+      'pterosaurios Colombia',
+      'Formación Rosablanca',
+      'Zapatoca Santander',
+      'Ornithocheiridae',
+      'UR-CP-0002',
+      'UR-CP-0003',
+    ],
+    category: 'Paleontología',
+    statusBadge: 'Registro verificado',
+    publishedAt: '2026-11-28',
+    readingTime: '4 min de lectura',
+    period: 'Cretácico Inferior (Valanginiano, ~139.8–132.9 Ma)',
+    region: 'Zapatoca (Santander) y Cundinamarca',
+    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+    coverAlt: 'Reconstrucción artística contextual de un ornitocheirido (recurso contextual, no corresponde a UR-CP-0002/0003)',
+    coverCredit: 'John Conway (CC BY-SA 3.0 · Wikimedia Commons · Recurso contextual)',
+    videoUrl: '/assets/video/ep06_pterosauria_vertical_9x16.mp4',
+    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+    videoDuration: '24 s',
+    videoNote:
+      'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos contextuales con licencia abierta (CC BY-SA 3.0 y CC BY-SA 4.0) debidamente rotulados; los ejemplares colombianos UR-CP-0002 y UR-CP-0003 son fragmentos parciales.',
+    excerpt:
+      'Una mandíbula parcial (UR-CP-0002) y una falange alar (UR-CP-0003) de la Formación Rosablanca en Zapatoca representan los primeros registros oficiales de pterosaurios descritos en Colombia.',
+    factsSummary: [
+      { label: 'Clasificación (cautela taxonómica)', value: 'Pterodactyloidea indet. / Ornithocheiridae indet.' },
+      { label: 'Unidad estratigráfica', value: 'Formación Rosablanca' },
+      { label: 'Edad geológica', value: 'Cretácico Inferior (Valanginiano, ~139.8–132.9 Ma)' },
+      { label: 'Ejemplares de Zapatoca', value: 'UR-CP-0002 (mandíbula izq.) y UR-CP-0003 (falange alar)' },
+      { label: 'Repositorio', value: 'Universidad del Rosario (Colección Paleontológica, Bogotá)' },
+      { label: 'Publicación primaria', value: 'Cadena, Unwin & Martill (2020), Cretaceous Research' },
+    ],
+    sections: [
+      {
+        heading: 'Los primeros pterosaurios descritos oficialmente en Colombia',
+        paragraphs: [
+          'En 2020, Edwin-Alberto Cadena, David M. Unwin y David M. Martill publicaron en Cretaceous Research los primeros registros oficiales de pterosaurios para Colombia, procedentes de estratos valanginianos (~135 Ma) de la Formación Rosablanca.',
+          'El material de Zapatoca (Santander), depositado en la Colección Paleontológica de la Universidad del Rosario, incluye un fragmento parcial de rama mandibular izquierda atribuido a Ornithocheiridae (UR-CP-0002) y una porción proximal de falange alar referida tentativamente a Ornithocheiroidea (UR-CP-0003), junto a un tercer ejemplar de Cundinamarca.',
+        ],
+      },
+      {
+        heading: 'Rigor científico frente a restos fragmentarios',
+        paragraphs: [
+          'Al tratarse de piezas parciales aisladas, los autores mantienen la clasificación abierta sin asignar una especie nueva ni extrapolar dimensiones corporales o estructuras craneales no observadas en los fósiles.',
+        ],
+      },
+    ],
+    evidenceGallery: [
+      {
+        url: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+        caption: 'Reconstrucción artística contextual de un ornitocheirido (no corresponde a los ejemplares colombianos UR-CP-0002/0003).',
+        credit: 'John Conway (CC BY-SA 3.0 · Wikimedia Commons)',
+      },
+      {
+        url: 'https://upload.wikimedia.org/wikipedia/commons/9/95/Ludodactylus_sibbicki_skeletal_reconstruction.png',
+        caption: 'Reconstrucción esquelética comparativa de ornitocheirido (recurso contextual).',
+        credit: 'Red Natters (CC BY-SA 4.0 · Wikimedia Commons)',
+      },
+    ],
+    faq: [
+      {
+        question: '¿Dónde se conservan los fósiles de Zapatoca?',
+        answer:
+          'Los ejemplares UR-CP-0002 y UR-CP-0003 se encuentran depositados en la Colección Paleontológica de la Universidad del Rosario, en Bogotá.',
+      },
+    ],
+    sources: [
+      {
+        label: 'Cadena, E.-A., Unwin, D. M. & Martill, D. M. (2020). Lower Cretaceous pterosaurs from Colombia. Cretaceous Research, 114, 104526.',
+        url: 'https://doi.org/10.1016/j.cretres.2020.104526',
+      },
+    ],
+  },
 ];
 
 export const blogPipelineQueue = [
@@ -1321,11 +1400,6 @@ export const blogPipelineQueue = [
     title: 'Purussaurus neivensis en La Venta (Huila)',
     status: 'En revisión científica',
     note: 'Cotejando holotipo USNM 10889 (Mook, 1941), ejemplares UCMP y fotografía verificada de espécimen colombiano.',
-  },
-  {
-    title: 'Pterosaurios de la Formación Rosablanca (Zapatoca)',
-    status: 'En revisión científica',
-    note: 'Cotejando UR-CP-0002 y UR-CP-0003 (Cadena, Unwin & Martill, 2020) y documentación visual con licencia.',
   },
 ];
 
