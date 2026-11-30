@@ -59,6 +59,7 @@ jobs:
                 '04': 'ep-04-formacion-paja',
                 '05': 'ep-05-pterygotus-cf-bolivianus',
                 '06': 'ep-06-pterosauria-rosablanca',
+                '09': 'ep-09-purussaurus-neivensis',
               };
               const match = targetVideo.match(/^ep0?(\d+)_([a-z0-9]+)/i);
               const epNum = match ? match[1].padStart(2, '0') : '03';

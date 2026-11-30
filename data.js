@@ -1393,13 +1393,98 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    slug: 'ep-09-purussaurus-neivensis',
+    title: 'Purussaurus neivensis: el caimán gigante del Mioceno en La Venta (Huila)',
+    seoTitle: 'Purussaurus neivensis · Caimán gigante de La Venta | COLOMBIA FÓSIL',
+    metaDescription:
+      'Purussaurus neivensis en el Mioceno medio de Colombia: holotipo USNM 10889 de La Venta (Huila), descrito por Mook (1941) y reasignado por Langston (1965).',
+    keywords: [
+      'Purussaurus neivensis',
+      'La Venta Huila',
+      'Grupo Honda',
+      'Formación Villavieja',
+      'USNM 10889',
+      'Mioceno Colombia',
+      'caimán gigante fósil',
+    ],
+    category: 'Paleontología',
+    statusBadge: 'Registro verificado',
+    publishedAt: '2026-11-29',
+    readingTime: '4 min de lectura',
+    period: 'Mioceno medio (Laventense, ~13 Ma)',
+    region: 'La Venta, Villavieja (Huila)',
+    coverImage:
+      'https://upload.wikimedia.org/wikipedia/commons/8/8d/Purussaurus_life_reconstruction.png',
+    coverAlt:
+      'Reconstrucción artística de Purussaurus (LiterallyMiguel, CC BY 4.0 vía Wikimedia Commons)',
+    coverCredit:
+      'LiterallyMiguel (CC BY 4.0 · Wikimedia Commons · Reconstrucción artística contextual)',
+    videoUrl: '/assets/video/ep09_purussaurus_vertical_9x16.mp4',
+    videoPoster:
+      'https://upload.wikimedia.org/wikipedia/commons/8/8d/Purussaurus_life_reconstruction.png',
+    videoDuration: '28 s',
+    videoNote:
+      'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos con licencias abiertas (CC BY 4.0 y CC BY-SA 4.0) debidamente rotulados; el holotipo fósil es USNM 10889.',
+    excerpt:
+      'Descrito originalmente por Charles C. Mook en 1941 a partir del holotipo USNM 10889, Purussaurus neivensis habitó los ríos y pantanos del Mioceno medio en La Venta (Huila).',
+    factsSummary: [
+      { label: 'Especie', value: 'Purussaurus neivensis (Mook, 1941)' },
+      { label: 'Holotipo', value: 'USNM 10889 (Smithsonian National Museum of Natural History)' },
+      { label: 'Unidad geológica', value: 'Grupo Honda / Formación Villavieja' },
+      { label: 'Localidad', value: 'La Venta, Villavieja, Huila (Colombia)' },
+    ],
+    sections: [
+      {
+        heading: 'Un depredador fluvial en el Mioceno de Colombia',
+        paragraphs: [
+          'Durante el Mioceno medio, la cuenca del Alto Magdalena albergaba un ecosistema fluvial y pantanoso conocido hoy internacionalmente por la fauna de La Venta.',
+          'Entre sus mayores depredadores acuáticos destaca Purussaurus neivensis, una especie de caimanino de gran tamaño adaptada a la captura de presas en medios fluviales.',
+        ],
+      },
+      {
+        heading: 'Historia del hallazgo: de Dinosuchus a Purussaurus',
+        paragraphs: [
+          'En 1941, Charles C. Mook describió los restos craneales colectados en Colombia bajo el nombre Dinosuchus neivensis en Proceedings of the United States National Museum.',
+          'Años más tarde, en su monografía de 1965 sobre crocodilianos fósiles de Colombia, Wann Langston Jr. reasignó formalmente la especie al género Purussaurus y describió ejemplares adicionales depositados en la Universidad de California (UCMP).',
+        ],
+      },
+      {
+        heading: 'Rigor científico: sin extrapolar datos de otras especies',
+        paragraphs: [
+          'En divulgación rigurosa es fundamental separar la especie colombiana de su pariente brasileño Purussaurus brasiliensis. Mediciones como las fuerzas de mordida superiores a 50,000 Newtons (Aureliano et al., 2015) corresponden al espécimen UFAC 1403 de P. brasiliensis y no deben atribuirse como datos empíricos directos de P. neivensis.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: '¿Dónde se encuentra el holotipo de Purussaurus neivensis?',
+        answer:
+          'El holotipo USNM 10889 se conserva en el Museo Nacional de Historia Natural del Instituto Smithsonian en Washington D.C., mientras que material de referencia adicional se resguarda en UCMP y en colecciones colombianas.',
+      },
+    ],
+    sources: [
+      {
+        label: 'Mook, C. C. (1941). A new fossil crocodilian from Colombia. Proceedings of the United States National Museum, 91(3122), 55–58.',
+        url: 'https://doi.org/10.5479/si.00963801.91-3122.55',
+      },
+      {
+        label: 'Langston, W. Jr. (1965). Fossil Crocodilians from Colombia and the Cenozoic History of the Crocodilia in South America. University of California Press.',
+        url: 'https://www.ucpress.edu/',
+      },
+      {
+        label: 'Aureliano, T. et al. (2015). Morphometry, Bite-Force, and Paleobiology of the Late Miocene Caiman Purussaurus brasiliensis. PLOS ONE, 10(2), e0117944.',
+        url: 'https://doi.org/10.1371/journal.pone.0117944',
+      },
+    ],
+  },
 ];
 
 export const blogPipelineQueue = [
   {
     title: 'Purussaurus neivensis en La Venta (Huila)',
-    status: 'En revisión científica',
-    note: 'Cotejando holotipo USNM 10889 (Mook, 1941), ejemplares UCMP y fotografía verificada de espécimen colombiano.',
+    status: 'Registro verificado y publicado',
+    note: 'Holotipo USNM 10889 (Mook, 1941), ejemplares UCMP y fuentes primarias verificadas.',
   },
 ];
 
