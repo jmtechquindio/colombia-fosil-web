@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Colombia Fósil · Autorización TikTok OAuth</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0e1714;
+      color: #f3f7f5;
+      margin: 0;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+    main {
+      max-width: 640px;
+      width: 100%;
+      background: #16241f;
+      border: 1px solid #2b443b;
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    h1 { margin-top: 0; font-size: 1.35rem; color: #9ee7c7; }
+    code, pre {
+      background: #0b120f;
+      border: 1px solid #2b443b;
+      border-radius: 8px;
+      padding: 0.75rem;
+      display: block;
+      word-break: break-all;
+      white-space: pre-wrap;
+      font-size: 0.9rem;
+    }
+    button {
+      margin-top: 0.75rem;
+      background: #25b884;
+      color: #07130f;
+      border: 0;
+      border-radius: 8px;
+      padding: 0.65rem 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .err { color: #ff8a8a; }
+    .ok { color: #9ee7c7; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Colombia Fósil · Callback OAuth de TikTok</h1>
+    <div id="status">Leyendo parámetros de autorización...</div>
+  </main>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get('code');
+    const error = params.get('error');
+    const errorDesc = params.get('error_description');
+    const container = document.getElementById('status');
+
+    if (error) {
+      container.innerHTML = `<p class="err"><strong>Error de TikTok:</strong> ${error} — ${errorDesc || ''}</p>`;
+    } else if (code) {
+      container.innerHTML = `
+        <p class="ok">Autorización recibida correctamente. Copia este código y pégalo en el workflow <code>Get TikTok Refresh Token</code> (o compártelo aquí en tu sesión):</p>
+        <pre id="codeBox"></pre>
+        <button id="copyBtn" type="button">Copiar código</button>
+      `;
+      document.getElementById('codeBox').textContent = code;
+      document.getElementById('copyBtn').addEventListener('click', async () => {
+        await navigator.clipboard.writeText(code);
+        document.getElementById('copyBtn').textContent = '✅ Código copiado';
+      });
+    } else {
+      container.innerHTML = '<p>No se recibió parámetro <code>?code=</code> en la URL. Inicia el flujo desde el enlace de autorización de TikTok.</p>';
+    }
+  </script>
+</body>
+</html>
