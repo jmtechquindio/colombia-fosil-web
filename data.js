@@ -936,9 +936,9 @@ export const blogPosts = [
     coverAlt:
       'Esqueleto fósil articulado del holotipo JVP-001 de Monquirasaurus boyacensis exhibido in situ en el Museo El Fósil de Monquirá',
     coverCredit: 'Edward M Johnson vía Wikimedia Commons · CC BY-SA 2.0',
-    videoUrl: null,
+    videoUrl: '/assets/video/ep02_monquirasaurus_vertical_9x16.mp4',
     videoPoster: '/assets/blog/monquirasaurus-jvp-001-museo.jpg',
-    videoDuration: '50 s (En render)',
+    videoDuration: '6 s',
     videoNote:
       'Episodio 2 oficial de COLOMBIA FÓSIL. Guion verificado basado en el holotipo JVP-001 y la revisión taxonómica de Noè & Gómez-Pérez (2021).',
     excerpt:
@@ -1475,6 +1475,82 @@ export const blogPosts = [
       {
         label: 'Aureliano, T. et al. (2015). Morphometry, Bite-Force, and Paleobiology of the Late Miocene Caiman Purussaurus brasiliensis. PLOS ONE, 10(2), e0117944.',
         url: 'https://doi.org/10.1371/journal.pone.0117944',
+      },
+    ],
+  },
+  {
+    slug: 'ep-07-padillasaurus-leivaensis',
+    title: 'Padillasaurus leivaensis: el primer dinosaurio saurópodo descrito en Colombia',
+    seoTitle: 'Padillasaurus leivaensis en Villa de Leyva: holotipo JACVM 0001 | COLOMBIA FÓSIL',
+    metaDescription:
+      'Padillasaurus leivaensis (Carballido et al., 2015): el primer dinosaurio saurópodo braquiosáurido descrito formalmente en Colombia, hallado en la Formación Paja de Villa de Leyva.',
+    keywords: [
+      'Padillasaurus leivaensis',
+      'dinosaurio saurópodo Colombia',
+      'JACVM 0001',
+      'Villa de Leyva',
+      'Formación Paja',
+      'Brachiosauridae',
+      'Barremiano',
+    ],
+    category: 'Paleontología',
+    statusBadge: 'Registro verificado',
+    publishedAt: '2026-12-01',
+    readingTime: '4 min de lectura',
+    period: 'Cretácico Inferior (Barremiano, 129.4–125.0 Ma)',
+    region: 'Ricaurte Alto · Villa de Leyva, Boyacá',
+    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Giraffatitan_DB.jpg',
+    coverAlt:
+      'Reconstrucción artística contextual de un dinosaurio braquiosáurido (Dmitry Bogdanov, Dominio Público vía Wikimedia Commons)',
+    coverCredit: 'Dmitry Bogdanov (Public domain · Wikimedia Commons · Recurso contextual)',
+    videoUrl: '/assets/video/ep07_padillasaurus_vertical_9x16.mp4',
+    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Giraffatitan_DB.jpg',
+    videoDuration: '55 s',
+    videoNote:
+      'Episodio 7 oficial de COLOMBIA FÓSIL. Toda reconstrucción de braquiosáurido es recurso artístico contextual; el holotipo JACVM 0001 corresponde a vértebras caudales 1–8.',
+    excerpt:
+      'Descrito en 2015 por Carballido y colaboradores a partir del holotipo JACVM 0001 en el CIP de Villa de Leyva, Padillasaurus leivaensis es el primer saurópodo formalmente registrado en Colombia.',
+    factsSummary: [
+      { label: 'Taxón verificado', value: 'Padillasaurus leivaensis Carballido et al., 2015' },
+      { label: 'Familia', value: 'Brachiosauridae (Sauropodomorpha)' },
+      { label: 'Unidad y edad', value: 'Formación Paja (Miembro Arcillolitas Abigarradas) · Barremiano (129.4–125.0 Ma)' },
+      { label: 'Holotipo', value: 'JACVM 0001 (vértebras caudales 1–8 con arcos hemales)' },
+      { label: 'Custodia', value: 'Centro de Investigaciones Paleontológicas (CIP), Villa de Leyva' },
+    ],
+    sections: [
+      {
+        heading: 'El primer saurópodo descrito formalmente en Colombia',
+        paragraphs: [
+          'En 2015, José Luis Carballido y colaboradores publicaron en Journal of Systematic Palaeontology la descripción formal de Padillasaurus leivaensis, el primer dinosaurio saurópodo oficialmente registrado para el territorio colombiano.',
+          'Al momento de su publicación, representaba además el único dinosaurio braquiosáurido confirmado en el Cretácico de Gondwana, ampliando de forma clave el conocimiento sobre la distribución de estos saurópodos en el norte de Sudamérica.',
+        ],
+      },
+      {
+        heading: 'Qué preserva realmente el holotipo JACVM 0001',
+        paragraphs: [
+          'El espécimen holotipo JACVM 0001, resguardado en el Centro de Investigaciones Paleontológicas (CIP) de Villa de Leyva, consiste en una serie articulada de ocho vértebras caudales (caudales 1 a 8) con sus arcos hemales asociados.',
+          'Aunque los restos corresponden a un dinosaurio terrestre, quedaron preservados en sedimentos marinos del Miembro Arcillolitas Abigarradas de la Formación Paja, probablemente tras el arrastre del cadáver hacia la antigua plataforma marina cretácica.',
+        ],
+      },
+      {
+        heading: 'Límites científicos obligatorios',
+        paragraphs: [
+          'Dado que el holotipo JACVM 0001 consta exclusivamente de vértebras caudales, no extrapolamos la morfología del cráneo, cuello o longitud corporal total ni atribuimos características anatómicas de otros géneros como Giraffatitan o Brachiosaurus.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: '¿Dónde se conserva el holotipo de Padillasaurus leivaensis?',
+        answer:
+          'El holotipo JACVM 0001 se encuentra custodiado en el Centro de Investigaciones Paleontológicas (CIP) en Villa de Leyva, Boyacá, Colombia.',
+      },
+    ],
+    sources: [
+      {
+        label:
+          'Carballido, J. L., Pol, D., Parra Ruge, M. L., Padilla Bernal, S., Páramo-Fonseca, M. E. & Etayo-Serna, F. (2015). A new Early Cretaceous brachiosaurid (Dinosauria, Neosauropoda) from northwestern Gondwana (Villa de Leiva, Colombia). Journal of Systematic Palaeontology, 13(9), 773–797.',
+        url: 'https://doi.org/10.1080/14772019.2014.998981',
       },
     ],
   },
