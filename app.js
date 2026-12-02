@@ -1465,7 +1465,7 @@ function renderBlogDetailPage(slug) {
           .map(
             (ev) => `
           <figure class="blog-evidence-card">
-            <img src="${escapeHtml(assetUrl(ev.image))}" alt="${escapeHtml(ev.alt)}" />
+            <img src="${escapeHtml(assetUrl(ev.image || ev.url))}" alt="${escapeHtml(ev.alt || ev.caption || '')}" />
             <figcaption>
               <strong>${escapeHtml(ev.caption)}</strong>
               <span>

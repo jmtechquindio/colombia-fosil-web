@@ -611,7 +611,7 @@ export const teamMembers = [
   {
     index: '02',
     initials: 'RS',
-    photo: null,
+    photo: '/assets/team-ricardo.jpg',
     name: 'Ricardo Soto Ramírez',
     role: 'Salud ocupacional · Vigía del patrimonio',
     facts: [
@@ -689,7 +689,7 @@ export const fossilsCatalog = [
   {
     id: 'ammonoidea-nicklesia-pulchella',
     title: 'Nicklesia pulchella (Ammonites de Colombia)',
-    image: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Nicklesia_pulchella.jpg',
+    image: '/assets/blog/nicklesia-pulchella.jpg',
     imageAlt: 'Fósil de ammonite Nicklesia pulchella mostrando las líneas de sutura y costillas tabuladas',
     credit: 'Ghedoghedo · CC BY-SA 3.0 · Wikimedia Commons',
     period: 'Cretácico temprano (Barremiano, ~129–125 Ma)',
@@ -1041,11 +1041,11 @@ export const blogPosts = [
     readingTime: '4 min de lectura',
     period: 'Cretácico temprano (Barremiano, ~129–125 Ma)',
     region: 'Villa de Leyva · Sutamarchán · Boyacá',
-    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Nicklesia_pulchella.jpg',
+    coverImage: '/assets/blog/nicklesia-pulchella.jpg',
     coverAlt: 'Concha fósil de Nicklesia pulchella con costillas y suturas tabuladas',
     coverCredit: 'Ghedoghedo vía Wikimedia Commons · CC BY-SA 3.0',
     videoUrl: '/assets/video/ep03_ammonoidea_vertical_9x16.mp4',
-    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Nicklesia_pulchella.jpg',
+    videoPoster: '/assets/blog/nicklesia-pulchella.jpg',
     videoDuration: '58 s',
     videoNote:
       'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Combina fósiles físicos reales en colecciones oficiales con animación explicativa rotulada como Reconstrucción artística.',
@@ -1084,7 +1084,7 @@ export const blogPosts = [
     ],
     evidenceGallery: [
       {
-        url: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Nicklesia_pulchella.jpg',
+        url: '/assets/blog/nicklesia-pulchella.jpg',
         caption: 'Concha fósil de Nicklesia pulchella exhibiendo costillaje discoidal típico de la familia Pulchelliidae.',
         credit: 'Ghedoghedo (CC BY-SA 3.0)',
       },
@@ -1241,11 +1241,11 @@ export const blogPosts = [
     readingTime: '4 min de lectura',
     period: 'Devónico Tardío (Frasniano)',
     region: 'Tunguaquita, Macizo de Floresta (Boyacá)',
-    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+    coverImage: '/assets/blog/pterygotus-environment.jpg',
     coverAlt: 'Reconstrucción artística contextual del género Pterygotus en ambiente acuático paleozoico (recurso contextual)',
     coverCredit: 'Paleobiome (CC0 · Wikimedia Commons · Recurso contextual)',
     videoUrl: '/assets/video/ep05_pterygotus_vertical_9x16.mp4',
-    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+    videoPoster: '/assets/blog/pterygotus-environment.jpg',
     videoDuration: '24 s',
     videoNote:
       'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos contextuales con licencia abierta (CC0 y CC BY-SA 4.0) debidamente rotulados; el ejemplar colombiano SGC-MGJRG.2018.I.5 es un fragmento de ramus de quelícera.',
@@ -1277,12 +1277,12 @@ export const blogPosts = [
     ],
     evidenceGallery: [
       {
-        url: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg',
+        url: '/assets/blog/pterygotus-environment.jpg',
         caption: 'Reconstrucción artística contextual del género Pterygotus (no corresponde al ejemplar colombiano SGC-MGJRG.2018.I.5).',
         credit: 'Paleobiome (CC0 · Wikimedia Commons)',
       },
       {
-        url: 'https://upload.wikimedia.org/wikipedia/commons/5/5b/20201227_Pterygotus_anglicus.png',
+        url: '/assets/blog/pterygotus-anglicus.png',
         caption: 'Reconstrucción comparativa de Pterygotus anglicus usada como referencia morfológica de quelíceras (recurso contextual).',
         credit: 'Junnn11 (CC BY-SA 4.0 · Wikimedia Commons)',
       },
@@ -1334,11 +1334,11 @@ export const blogPosts = [
     readingTime: '4 min de lectura',
     period: 'Cretácico Inferior (Valanginiano, ~139.8–132.9 Ma)',
     region: 'Zapatoca (Santander) y Cundinamarca',
-    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+    coverImage: '/assets/blog/anhanguera-jconway.jpg',
     coverAlt: 'Reconstrucción artística contextual de un ornitocheirido (recurso contextual, no corresponde a UR-CP-0002/0003)',
     coverCredit: 'John Conway (CC BY-SA 3.0 · Wikimedia Commons · Recurso contextual)',
     videoUrl: '/assets/video/ep06_pterosauria_vertical_9x16.mp4',
-    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+    videoPoster: '/assets/blog/anhanguera-jconway.jpg',
     videoDuration: '24 s',
     videoNote:
       'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos contextuales con licencia abierta (CC BY-SA 3.0 y CC BY-SA 4.0) debidamente rotulados; los ejemplares colombianos UR-CP-0002 y UR-CP-0003 son fragmentos parciales.',
@@ -1369,12 +1369,12 @@ export const blogPosts = [
     ],
     evidenceGallery: [
       {
-        url: 'https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg',
+        url: '/assets/blog/anhanguera-jconway.jpg',
         caption: 'Reconstrucción artística contextual de un ornitocheirido (no corresponde a los ejemplares colombianos UR-CP-0002/0003).',
         credit: 'John Conway (CC BY-SA 3.0 · Wikimedia Commons)',
       },
       {
-        url: 'https://upload.wikimedia.org/wikipedia/commons/9/95/Ludodactylus_sibbicki_skeletal_reconstruction.png',
+        url: '/assets/blog/ludodactylus-skeletal.png',
         caption: 'Reconstrucción esquelética comparativa de ornitocheirido (recurso contextual).',
         credit: 'Red Natters (CC BY-SA 4.0 · Wikimedia Commons)',
       },
@@ -1415,14 +1415,14 @@ export const blogPosts = [
     period: 'Mioceno medio (Laventense, ~13 Ma)',
     region: 'La Venta, Villavieja (Huila)',
     coverImage:
-      'https://upload.wikimedia.org/wikipedia/commons/8/8d/Purussaurus_life_reconstruction.png',
+      '/assets/blog/purussaurus-reconstruction.png',
     coverAlt:
       'Reconstrucción artística de Purussaurus (LiterallyMiguel, CC BY 4.0 vía Wikimedia Commons)',
     coverCredit:
       'LiterallyMiguel (CC BY 4.0 · Wikimedia Commons · Reconstrucción artística contextual)',
     videoUrl: '/assets/video/ep09_purussaurus_vertical_9x16.mp4',
     videoPoster:
-      'https://upload.wikimedia.org/wikipedia/commons/8/8d/Purussaurus_life_reconstruction.png',
+      '/assets/blog/purussaurus-reconstruction.png',
     videoDuration: '28 s',
     videoNote:
       'Video divulgativo oficial de COLOMBIA FÓSIL (v1.0.0). Utiliza recursos con licencias abiertas (CC BY 4.0 y CC BY-SA 4.0) debidamente rotulados; el holotipo fósil es USNM 10889.',
@@ -1499,12 +1499,12 @@ export const blogPosts = [
     readingTime: '4 min de lectura',
     period: 'Cretácico Inferior (Barremiano, 129.4–125.0 Ma)',
     region: 'Ricaurte Alto · Villa de Leyva, Boyacá',
-    coverImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Giraffatitan_DB.jpg',
+    coverImage: '/assets/blog/giraffatitan-db.jpg',
     coverAlt:
       'Reconstrucción artística contextual de un dinosaurio braquiosáurido (Dmitry Bogdanov, Dominio Público vía Wikimedia Commons)',
     coverCredit: 'Dmitry Bogdanov (Public domain · Wikimedia Commons · Recurso contextual)',
     videoUrl: '/assets/video/ep07_padillasaurus_vertical_9x16.mp4',
-    videoPoster: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Giraffatitan_DB.jpg',
+    videoPoster: '/assets/blog/giraffatitan-db.jpg',
     videoDuration: '55 s',
     videoNote:
       'Episodio 7 oficial de COLOMBIA FÓSIL. Toda reconstrucción de braquiosáurido es recurso artístico contextual; el holotipo JACVM 0001 corresponde a vértebras caudales 1–8.',
