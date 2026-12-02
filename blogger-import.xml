@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:gd="http://schemas.google.com/g/2005">
   <id>tag:blogger.com,1999:blog-colombiafosil</id>
-  <updated>2026-12-01T16:40:26.212Z</updated>
+  <updated>2026-12-02T01:38:22.751Z</updated>
   <title type="text">COLOMBIA FÓSIL</title>
   <generator version="1.0">Colombia Fósil Syndication</generator>
   <entry>
@@ -140,7 +140,7 @@
     <category scheme="http://www.blogger.com/atom/ns#" term="bioestratigrafía Cretácico" />
     <category scheme="http://www.blogger.com/atom/ns#" term="Pedro Patarroyo" />
     <title type="text">Ammonites de Colombia: el reloj biológico del mar cretácico y sus espirales fósiles</title>
-    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/4/4b/Nicklesia_pulchella.jpg&quot; alt=&quot;Concha fósil de Nicklesia pulchella con costillas y suturas tabuladas&quot; /&gt;&lt;figcaption&gt;Ghedoghedo vía Wikimedia Commons · CC BY-SA 3.0&lt;/figcaption&gt;&lt;/figure&gt;
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/nicklesia-pulchella.jpg&quot; alt=&quot;Concha fósil de Nicklesia pulchella con costillas y suturas tabuladas&quot; /&gt;&lt;figcaption&gt;Ghedoghedo vía Wikimedia Commons · CC BY-SA 3.0&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;strong&gt;Hace 125 millones de años, moluscos cefalópodos con conchas de flotabilidad hidrostática dominaron los mares tropicales de Boyacá y Santander. Hoy son la herramienta bioestratigráfica más precisa para datar rocas cretácicas.&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Taxón verificado:&lt;/strong&gt; Nicklesia pulchella (d&apos;Orbigny, 1840) / Pulchelliidae&lt;/li&gt;
@@ -228,7 +228,7 @@
     <category scheme="http://www.blogger.com/atom/ns#" term="Formación Cuche" />
     <category scheme="http://www.blogger.com/atom/ns#" term="Devónico Boyacá" />
     <title type="text">Pterygotus cf. P. bolivianus: el primer euriptérido descrito en Colombia (Formación Cuche, Boyacá)</title>
-    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/4/4b/Pterygotus_in_enviroment.jpg&quot; alt=&quot;Reconstrucción artística contextual del género Pterygotus en ambiente acuático paleozoico (recurso contextual)&quot; /&gt;&lt;figcaption&gt;Paleobiome (CC0 · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/pterygotus-environment.jpg&quot; alt=&quot;Reconstrucción artística contextual del género Pterygotus en ambiente acuático paleozoico (recurso contextual)&quot; /&gt;&lt;figcaption&gt;Paleobiome (CC0 · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;strong&gt;Un fragmento de quelícera hallado en la Formación Cuche (Boyacá) y catalogado como SGC-MGJRG.2018.I.5 representa el primer euriptérido descrito oficialmente para Colombia.&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Taxón (con calificador abierto):&lt;/strong&gt; Pterygotus cf. P. bolivianus&lt;/li&gt;
@@ -268,7 +268,7 @@
     <category scheme="http://www.blogger.com/atom/ns#" term="Ornithocheiridae" />
     <category scheme="http://www.blogger.com/atom/ns#" term="UR-CP-0002" />
     <title type="text">Pterosaurios del Cretácico Inferior de Colombia: los hallazgos de Zapatoca (Formación Rosablanca)</title>
-    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/1/10/Anhanguera_piscator_jconway.jpg&quot; alt=&quot;Reconstrucción artística contextual de un ornitocheirido (recurso contextual, no corresponde a UR-CP-0002/0003)&quot; /&gt;&lt;figcaption&gt;John Conway (CC BY-SA 3.0 · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/anhanguera-jconway.jpg&quot; alt=&quot;Reconstrucción artística contextual de un ornitocheirido (recurso contextual, no corresponde a UR-CP-0002/0003)&quot; /&gt;&lt;figcaption&gt;John Conway (CC BY-SA 3.0 · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;strong&gt;Una mandíbula parcial (UR-CP-0002) y una falange alar (UR-CP-0003) de la Formación Rosablanca en Zapatoca representan los primeros registros oficiales de pterosaurios descritos en Colombia.&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Clasificación (cautela taxonómica):&lt;/strong&gt; Pterodactyloidea indet. / Ornithocheiridae indet.&lt;/li&gt;
@@ -304,7 +304,7 @@
     <category scheme="http://www.blogger.com/atom/ns#" term="Formación Villavieja" />
     <category scheme="http://www.blogger.com/atom/ns#" term="USNM 10889" />
     <title type="text">Purussaurus neivensis: el caimán gigante del Mioceno en La Venta (Huila)</title>
-    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/8/8d/Purussaurus_life_reconstruction.png&quot; alt=&quot;Reconstrucción artística de Purussaurus (LiterallyMiguel, CC BY 4.0 vía Wikimedia Commons)&quot; /&gt;&lt;figcaption&gt;LiterallyMiguel (CC BY 4.0 · Wikimedia Commons · Reconstrucción artística contextual)&lt;/figcaption&gt;&lt;/figure&gt;
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/purussaurus-reconstruction.png&quot; alt=&quot;Reconstrucción artística de Purussaurus (LiterallyMiguel, CC BY 4.0 vía Wikimedia Commons)&quot; /&gt;&lt;figcaption&gt;LiterallyMiguel (CC BY 4.0 · Wikimedia Commons · Reconstrucción artística contextual)&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;strong&gt;Descrito originalmente por Charles C. Mook en 1941 a partir del holotipo USNM 10889, Purussaurus neivensis habitó los ríos y pantanos del Mioceno medio en La Venta (Huila).&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Especie:&lt;/strong&gt; Purussaurus neivensis (Mook, 1941)&lt;/li&gt;
@@ -343,7 +343,7 @@
     <category scheme="http://www.blogger.com/atom/ns#" term="Villa de Leyva" />
     <category scheme="http://www.blogger.com/atom/ns#" term="Formación Paja" />
     <title type="text">Padillasaurus leivaensis: el primer dinosaurio saurópodo descrito en Colombia</title>
-    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://upload.wikimedia.org/wikipedia/commons/4/4d/Giraffatitan_DB.jpg&quot; alt=&quot;Reconstrucción artística contextual de un dinosaurio braquiosáurido (Dmitry Bogdanov, Dominio Público vía Wikimedia Commons)&quot; /&gt;&lt;figcaption&gt;Dmitry Bogdanov (Public domain · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/giraffatitan-db.jpg&quot; alt=&quot;Reconstrucción artística contextual de un dinosaurio braquiosáurido (Dmitry Bogdanov, Dominio Público vía Wikimedia Commons)&quot; /&gt;&lt;figcaption&gt;Dmitry Bogdanov (Public domain · Wikimedia Commons · Recurso contextual)&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;strong&gt;Descrito en 2015 por Carballido y colaboradores a partir del holotipo JACVM 0001 en el CIP de Villa de Leyva, Padillasaurus leivaensis es el primer saurópodo formalmente registrado en Colombia.&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Taxón verificado:&lt;/strong&gt; Padillasaurus leivaensis Carballido et al., 2015&lt;/li&gt;
