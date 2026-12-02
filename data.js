@@ -1,5 +1,5 @@
-export const WHATSAPP_DISPLAY = '+57 322 625 0965';
-export const WHATSAPP_URL = 'https://wa.me/573226250965';
+export const WHATSAPP_DISPLAY = '+57 304 268 8962';
+export const WHATSAPP_URL = 'https://wa.me/573042688962';
 
 export const navItems = [
   { label: 'Inicio', path: '/' },
