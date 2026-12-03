@@ -163,6 +163,8 @@ function renderHomePage() {
           src="${assetUrl('/assets/fosil-roca-portada.png')}"
           alt="Detalle de una roca con una impresión fósil, fotografía compartida para COLOMBIA FÓSIL"
           class="hero-image"
+          fetchpriority="high"
+          decoding="async"
         />
         <div class="container-shell hero-inner">
           <div class="eyebrow">TURISMO GEOARQUEOLÓGICO · CIENCIA Y COMUNIDAD</div>
@@ -262,6 +264,8 @@ function renderHomePage() {
         <img
           src="${assetUrl('/assets/hero.webp')}"
           alt="Palmas de cera y montañas del Valle de Cocora, Colombia"
+          loading="lazy"
+          decoding="async"
         />
         <figcaption>
           <span>Valle de Cocora · Un paisaje para observar y comprender</span>
@@ -1964,7 +1968,16 @@ function resolvePage(pathname, search) {
     return renderExpedicionDetailPage(clean.slice('/expediciones/'.length));
   }
   if (clean === '/servicios') return renderServiciosPage();
-  if (clean === '/experiencias') return renderExperienciasPage();
+  if (clean === '/experiencias') {
+    const params = new URLSearchParams(search);
+    const disc = params.get('disciplina');
+    if (disc && experienceFilters.includes(disc)) {
+      state.activeExperienceFilter = disc;
+    } else if (!disc) {
+      state.activeExperienceFilter = 'Todas';
+    }
+    return renderExperienciasPage();
+  }
   if (clean.startsWith('/experiencias/')) {
     return renderExperienciaDetailPage(clean.slice('/experiencias/'.length));
   }
@@ -2048,7 +2061,15 @@ function attachPageHandlers(appRoot) {
 
   appRoot.querySelectorAll('[data-exp-filter]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.activeExperienceFilter = btn.getAttribute('data-exp-filter') || 'Todas';
+      const next = btn.getAttribute('data-exp-filter') || 'Todas';
+      state.activeExperienceFilter = next;
+      const suffix =
+        next && next !== 'Todas' ? `?disciplina=${encodeURIComponent(next)}` : '';
+      if (window.location.protocol === 'file:') {
+        window.history.replaceState(null, '', `#/experiencias${suffix}`);
+      } else {
+        window.history.replaceState(null, '', `${BASE_PATH}/experiencias${suffix}`);
+      }
       render(false);
     });
   });
@@ -2139,6 +2160,23 @@ function updateSeoHead(page) {
       document.head.appendChild(link);
     }
     link.setAttribute('href', canonicalUrl);
+
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+  }
+
+  const ogType = document.querySelector('meta[property="og:type"]');
+  if (ogType) ogType.setAttribute('content', page.ogType || 'website');
+
+  if (window.location.protocol !== 'file:') {
+    const imgPath = page.ogImage || '/assets/fosil-roca-portada.png';
+    const fullImgUrl = imgPath.startsWith('http')
+      ? imgPath
+      : `${window.location.origin}${BASE_PATH}${imgPath.startsWith('/') ? imgPath : `/${imgPath}`}`;
+    const ogImg = document.querySelector('meta[property="og:image"]');
+    if (ogImg) ogImg.setAttribute('content', fullImgUrl);
+    const twImg = document.querySelector('meta[name="twitter:image"]');
+    if (twImg) twImg.setAttribute('content', fullImgUrl);
   }
 
   const existingLd = document.getElementById('seo-jsonld');

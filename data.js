@@ -22,11 +22,11 @@ export const footerLinks = [
 ];
 
 export const disciplines = [
-  { label: 'Geología', icon: 'layers', path: '/experiencias' },
-  { label: 'Paleontología', icon: 'fingerprint', path: '/experiencias' },
-  { label: 'Espeleología', icon: 'mountain', path: '/experiencias' },
-  { label: 'Biodiversidad', icon: 'leaf', path: '/experiencias' },
-  { label: 'Astronomía', icon: 'orbit', path: '/experiencias' },
+  { label: 'Geología', icon: 'layers', path: '/experiencias?disciplina=Geolog%C3%ADa' },
+  { label: 'Paleontología', icon: 'fingerprint', path: '/experiencias?disciplina=Paleontolog%C3%ADa' },
+  { label: 'Espeleología', icon: 'mountain', path: '/experiencias?disciplina=Espeleolog%C3%ADa' },
+  { label: 'Biodiversidad', icon: 'leaf', path: '/experiencias?disciplina=Biodiversidad' },
+  { label: 'Astronomía', icon: 'orbit', path: '/experiencias?disciplina=Astronom%C3%ADa' },
 ];
 
 export const expeditionCategories = [

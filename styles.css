@@ -9,6 +9,7 @@
   --accent: oklch(93% 0.025 155);
   --border: oklch(88% 0.009 190);
   --input: oklch(88% 0.009 190);
+  --input-border: oklch(64% 0.015 190);
   --destructive: oklch(55% 0.19 25);
   --hero-foreground: oklch(99% 0.003 90);
   --ink: oklch(23.5% 0.044 229);
@@ -1894,7 +1895,7 @@ main:focus {
 }
 
 .fossil-filter-field select {
-  border: 1px solid var(--border);
+  border: 1px solid var(--input-border);
   background: var(--background);
   border-radius: 3px;
   min-height: 44px;
@@ -2095,17 +2096,17 @@ main:focus {
 }
 
 .field .optional-note {
-  display: block;
-  font-size: 12px;
+  display: inline;
+  font-size: 13px;
   font-weight: 400;
   color: var(--muted-foreground);
-  margin-top: 2px;
+  margin-left: 4px;
 }
 
 .field input,
 .field select,
 .field textarea {
-  border: 1px solid var(--border);
+  border: 1px solid var(--input-border);
   background: var(--background);
   border-radius: 3px;
   width: 100%;
@@ -2113,6 +2114,24 @@ main:focus {
   padding: 12px;
   font-size: 16px;
   font-weight: 400;
+  transition: border-color 0.15s ease, outline-color 0.15s ease;
+}
+
+.field input.is-invalid,
+.field select.is-invalid,
+.field textarea.is-invalid {
+  border-color: var(--destructive);
+}
+
+.field-error {
+  color: var(--destructive);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.consent.is-invalid {
+  color: var(--destructive);
 }
 
 .field input:focus,
@@ -2465,7 +2484,7 @@ main:focus {
 .blog-search-box input {
   min-width: 260px;
   padding: 10px 14px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--input-border);
   border-radius: 8px;
   background: var(--card);
   color: var(--foreground);

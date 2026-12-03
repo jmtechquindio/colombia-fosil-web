@@ -234,7 +234,7 @@ export function renderExpeditionCard(exp, audienceMode = 'explorer') {
   const expUrl = routeHref(`/expediciones/${exp.slug}`);
 
   const visualInner = exp.image
-    ? `<img src="${escapeHtml(assetUrl(exp.image))}" alt="${escapeHtml(exp.imageAlt)}" />`
+    ? `<img src="${escapeHtml(assetUrl(exp.image))}" alt="${escapeHtml(exp.imageAlt)}" loading="lazy" decoding="async" />`
     : topo;
 
   const photoCredit = exp.image
@@ -306,7 +306,7 @@ export function renderDestinationCard(dest) {
   const destUrl = routeHref(`/destinos/${dest.slug}`);
   const isSpecimen = dest.slug === 'territorios-paleontologicos';
   const visual = dest.image
-    ? `<img src="${escapeHtml(assetUrl(dest.image))}" alt="${escapeHtml(dest.imageAlt)}" class="${
+    ? `<img src="${escapeHtml(assetUrl(dest.image))}" alt="${escapeHtml(dest.imageAlt)}" loading="lazy" decoding="async" class="${
         isSpecimen ? '' : 'photo-cover'
       }" />`
     : `<div class="territory-placeholder">
@@ -352,6 +352,7 @@ export function renderContactForm(formId = 'contact-form') {
               maxlength="120"
               autocomplete="name"
             />
+            <span class="field-error" data-field-error="name" hidden></span>
           </label>
 
           <label class="field">
@@ -363,6 +364,7 @@ export function renderContactForm(formId = 'contact-form') {
               maxlength="254"
               autocomplete="email"
             />
+            <span class="field-error" data-field-error="email" hidden></span>
           </label>
 
           <label class="field full-width">
@@ -412,6 +414,7 @@ export function renderContactForm(formId = 'contact-form') {
               minlength="10"
               maxlength="4000"
             ></textarea>
+            <span class="field-error" data-field-error="message" hidden></span>
           </label>
         </div>
 
@@ -420,13 +423,14 @@ export function renderContactForm(formId = 'contact-form') {
           <input type="text" name="website" tabindex="-1" autocomplete="off" />
         </label>
 
-        <label class="consent">
+        <label class="consent" data-consent-label>
           <input type="checkbox" name="consent" required />
           <span>
             Autorizo el uso de estos datos para gestionar mi consulta según la
             <a href="${routeHref('/privacidad')}" data-nav-link>información de privacidad</a>.
           </span>
         </label>
+        <p class="field-error" data-field-error="consent" hidden></p>
 
         <p class="form-error" role="alert" hidden></p>
 
@@ -450,6 +454,31 @@ export function renderContactForm(formId = 'contact-form') {
 
 export function attachContactFormHandlers(root) {
   root.querySelectorAll('form[id]').forEach((form) => {
+    const clearFieldError = (fieldName) => {
+      const input = form.querySelector(`[name="${fieldName}"]`);
+      const errNode = form.querySelector(`[data-field-error="${fieldName}"]`);
+      if (input) {
+        input.classList.remove('is-invalid');
+        input.removeAttribute('aria-invalid');
+      }
+      if (fieldName === 'consent') {
+        const consentLabel = form.querySelector('[data-consent-label]');
+        if (consentLabel) consentLabel.classList.remove('is-invalid');
+      }
+      if (errNode) {
+        errNode.textContent = '';
+        errNode.hidden = true;
+      }
+    };
+
+    ['name', 'email', 'message', 'consent'].forEach((fieldName) => {
+      const el = form.querySelector(`[name="${fieldName}"]`);
+      if (el) {
+        const evt = fieldName === 'consent' ? 'change' : 'input';
+        el.addEventListener(evt, () => clearFieldError(fieldName));
+      }
+    });
+
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const wrapper = form.closest('[data-contact-wrapper]');
@@ -472,10 +501,41 @@ export function attachContactFormHandlers(root) {
       }
 
       const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      if (name.length < 2 || !emailValid || message.length < 10 || !consent) {
+      const fieldErrors = {
+        name: name.length < 2 ? 'Ingresa tu nombre (mínimo 2 caracteres).' : '',
+        email: !emailValid ? 'Ingresa un correo electrónico válido.' : '',
+        message: message.length < 10 ? 'Escribe un mensaje de al menos 10 caracteres.' : '',
+        consent: !consent ? 'Autoriza el uso de tus datos para gestionar la consulta.' : '',
+      };
+
+      let firstInvalid = null;
+      Object.entries(fieldErrors).forEach(([fieldName, msg]) => {
+        const input = form.querySelector(`[name="${fieldName}"]`);
+        const errNode = form.querySelector(`[data-field-error="${fieldName}"]`);
+        if (msg) {
+          if (input) {
+            input.classList.add('is-invalid');
+            input.setAttribute('aria-invalid', 'true');
+            if (!firstInvalid) firstInvalid = input;
+          }
+          if (fieldName === 'consent') {
+            const consentLabel = form.querySelector('[data-consent-label]');
+            if (consentLabel) consentLabel.classList.add('is-invalid');
+          }
+          if (errNode) {
+            errNode.textContent = msg;
+            errNode.hidden = false;
+          }
+        } else {
+          clearFieldError(fieldName);
+        }
+      });
+
+      if (firstInvalid) {
         errorEl.textContent =
-          'Revisa los datos y autoriza el tratamiento de tu consulta. El mensaje debe tener al menos 10 caracteres.';
+          'Revisa los campos marcados antes de enviar tu consulta.';
         errorEl.hidden = false;
+        firstInvalid.focus();
         return;
       }
 
