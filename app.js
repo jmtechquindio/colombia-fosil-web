@@ -614,7 +614,19 @@ function renderServiciosPage() {
         </p>
         <div class="card-grid">
           <article class="service-card">
-            ${icons.mountain('service-card-icon')}
+            <a href="${routeHref('/expediciones')}" class="service-card-media" data-nav-link>
+              <img
+                src="${assetUrl('/assets/expeditions/desierto-cresta-expedicionarios.jpg')}"
+                alt="Dos expedicionarios sobre crestas rojas erosionadas con paisaje andino al fondo"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="photo-source-caption">Archivo de campo COLOMBIA FÓSIL</div>
+            <div class="service-card-header">
+              ${icons.mountain('service-card-icon')}
+              <span class="card-label">TRAVESÍAS COMPLETAS</span>
+            </div>
             <h2>Expediciones geoarqueológicas</h2>
             <p class="section-copy">
               Planes completos en Desierto (3 días), Guaviare (4 días) y Vaupés–Morroco (7 días)
@@ -626,7 +638,19 @@ function renderServiciosPage() {
           </article>
 
           <article class="service-card">
-            ${icons.compass('service-card-icon')}
+            <a href="${routeHref('/experiencias')}" class="service-card-media" data-nav-link>
+              <img
+                src="${assetUrl('/assets/expeditions/desierto-estratos-multicolor.jpg')}"
+                alt="Ladera árida con horizontes estratigráficos ocres, rojizos y grises"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="photo-source-caption">Archivo de campo COLOMBIA FÓSIL</div>
+            <div class="service-card-header">
+              ${icons.compass('service-card-icon')}
+              <span class="card-label">EJES TEMÁTICOS</span>
+            </div>
             <h2>Experiencias por disciplina</h2>
             <p class="section-copy">
               Geología, paleontología, espeleología, biodiversidad, patrimonio cultural y astronomía
@@ -638,7 +662,19 @@ function renderServiciosPage() {
           </article>
 
           <article class="service-card">
-            ${icons.graduationCap('service-card-icon')}
+            <a href="${routeHref('/instituciones')}" class="service-card-media" data-nav-link>
+              <img
+                src="${assetUrl('/assets/expeditions/desierto-campo-estratos.jpg')}"
+                alt="Geólogo en campo frente a secuencia de estratos ocres, grises y púrpuras"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="photo-source-caption">Archivo de campo COLOMBIA FÓSIL</div>
+            <div class="service-card-header">
+              ${icons.graduationCap('service-card-icon')}
+              <span class="card-label">SALIDAS ACADÉMICAS</span>
+            </div>
             <h2>Instituciones educativas</h2>
             <p class="section-copy">
               Líneas de trabajo para colegios, universidades y grupos académicos interesados en

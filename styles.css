@@ -1706,13 +1706,43 @@ main:focus {
 .service-card {
   border-top: 1px solid var(--border);
   padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card-media {
+  display: block;
+  aspect-ratio: 16 / 10;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--muted);
+  margin-bottom: 12px;
+}
+
+.service-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.service-card-media:hover img {
+  transform: scale(1.03);
+}
+
+.service-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
 }
 
 .service-card-icon {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   color: var(--primary);
-  margin-bottom: 14px;
+  flex-shrink: 0;
 }
 
 .service-card h2 {
@@ -1722,6 +1752,11 @@ main:focus {
 
 .service-card p {
   margin-bottom: 20px;
+}
+
+.service-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .cta-divider {
