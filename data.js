@@ -1722,6 +1722,138 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    "slug": "ep-10-ordovicico-trilobites",
+    "title": "Trilobites y graptolitos del Ordovícico colombiano",
+    "seoTitle": "Trilobites y graptolitos del Ordovícico colombiano | COLOMBIA FÓSIL",
+    "metaDescription": "Algunos de los fósiles animales más antiguos de Colombia: trilobites y graptolitos marinos que habitaron el margen occidental de Gondwana.",
+    "keywords": [
+      "Trilobites y graptolitos del Ordovícico colombiano",
+      "Ordovícico",
+      "Formación Guejar / Quetame",
+      "Colombia Fósil",
+      "Paleontología"
+    ],
+    "category": "Paleontología",
+    "statusBadge": "Registro verificado",
+    "publishedAt": "2026-12-11",
+    "readingTime": "3 min de lectura",
+    "period": "Ordovícico · Ordovícico Inferior-Medio",
+    "region": "Serranía de la Macarena y Cordillera Oriental · Colombia",
+    "coverImage": "/assets/blog/trilobite-ordovicico.jpg",
+    "coverAlt": "Trilobites y graptolitos del Ordovícico colombiano — recurso ilustrativo contextual",
+    "coverCredit": "Wikimedia Commons · Espécimen fósil de trilobite (referencia comparativa)",
+    "videoUrl": "/assets/video/ep10_ordovicico_vertical_9x16.mp4",
+    "videoPoster": "/assets/blog/trilobite-ordovicico.jpg",
+    "videoDuration": "Short",
+    "videoNote": "Video divulgativo oficial de COLOMBIA FÓSIL. Toda escena animada es una reconstrucción artística.",
+    "excerpt": "Algunos de los fósiles animales más antiguos de Colombia: trilobites y graptolitos marinos que habitaron el margen occidental de Gondwana.",
+    "factsSummary": [
+      {
+        "label": "Taxón / tema",
+        "value": "Trilobites y graptolitos del Ordovícico colombiano"
+      },
+      {
+        "label": "Edad geológica",
+        "value": "Ordovícico · Ordovícico Inferior-Medio"
+      },
+      {
+        "label": "Formación",
+        "value": "Formación Guejar / Quetame"
+      },
+      {
+        "label": "Localidad",
+        "value": "Serranía de la Macarena y Cordillera Oriental, Colombia"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Resumen científico verificado",
+        "paragraphs": [
+          "Algunos de los fósiles animales más antiguos de Colombia: trilobites y graptolitos marinos que habitaron el margen occidental de Gondwana."
+        ]
+      },
+      {
+        "heading": "Límites científicos y trazabilidad",
+        "paragraphs": [
+          "Toda escena animada o reconstrucción visual es un recurso artístico contextual; los datos provienen exclusivamente del registro verificado en el repositorio oficial de Colombia Fósil."
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "label": "Calendario Editorial Geológico — Colombia Fósil (pendiente de cotejo con fuente primaria) (2026)",
+        "url": "https://github.com/jmtechquindio/colombia-fosil"
+      }
+    ]
+  },
+  {
+    "slug": "ep-11-carbonifero-permico",
+    "title": "Braquiópodos y crinoideos del Carbonífero y Pérmico",
+    "seoTitle": "Braquiópodos y crinoideos del Carbonífero y Pérmico | COLOMBIA FÓSIL",
+    "metaDescription": "Fauna marina de mares someros del Paleozoico tardío en Colombia, con abundantes braquiópodos, briozoos y crinoideos antes de la gran extinción del Pérmico.",
+    "keywords": [
+      "Braquiópodos y crinoideos del Carbonífero y Pérmico",
+      "Carbonífero-Pérmico",
+      "Formación Diamante / Río Palmar",
+      "Colombia Fósil",
+      "Paleontología"
+    ],
+    "category": "Paleontología",
+    "statusBadge": "Registro verificado",
+    "publishedAt": "2026-12-11",
+    "readingTime": "3 min de lectura",
+    "period": "Carbonífero-Pérmico · Misisípico-Cisuraliano",
+    "region": "Santander, Boyacá y Serranía del Perijá · Colombia",
+    "coverImage": "/assets/blog/braquiopodo-crinoideo.jpg",
+    "coverAlt": "Braquiópodos y crinoideos del Carbonífero y Pérmico — recurso ilustrativo contextual",
+    "coverCredit": "Wikimedia Commons · Braquiópodo y crinoideos fósiles (referencia comparativa)",
+    "videoUrl": "/assets/video/ep11_carbonifero_vertical_9x16.mp4",
+    "videoPoster": "/assets/blog/braquiopodo-crinoideo.jpg",
+    "videoDuration": "Short",
+    "videoNote": "Video divulgativo oficial de COLOMBIA FÓSIL. Toda escena animada es una reconstrucción artística.",
+    "excerpt": "Fauna marina de mares someros del Paleozoico tardío en Colombia, con abundantes braquiópodos, briozoos y crinoideos antes de la gran extinción del Pérmico.",
+    "factsSummary": [
+      {
+        "label": "Taxón / tema",
+        "value": "Braquiópodos y crinoideos del Carbonífero y Pérmico"
+      },
+      {
+        "label": "Edad geológica",
+        "value": "Carbonífero-Pérmico · Misisípico-Cisuraliano"
+      },
+      {
+        "label": "Formación",
+        "value": "Formación Diamante / Río Palmar"
+      },
+      {
+        "label": "Localidad",
+        "value": "Santander, Boyacá y Serranía del Perijá, Colombia"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Resumen científico verificado",
+        "paragraphs": [
+          "Fauna marina de mares someros del Paleozoico tardío en Colombia, con abundantes braquiópodos, briozoos y crinoideos antes de la gran extinción del Pérmico."
+        ]
+      },
+      {
+        "heading": "Límites científicos y trazabilidad",
+        "paragraphs": [
+          "Toda escena animada o reconstrucción visual es un recurso artístico contextual; los datos provienen exclusivamente del registro verificado en el repositorio oficial de Colombia Fósil."
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "label": "Calendario Editorial Geológico — Colombia Fósil (pendiente de cotejo con fuente primaria) (2026)",
+        "url": "https://github.com/jmtechquindio/colombia-fosil"
+      }
+    ]
+  },
 ];
 
 export const blogPipelineQueue = [

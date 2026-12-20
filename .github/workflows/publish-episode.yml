@@ -1,0 +1,43 @@
+name: Publish Episode to Blog Web
+
+on:
+  repository_dispatch:
+    types: [colombia-fosil-publish-episode]
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: 'Knowledge record ID (e.g. ep-11-carbonifero-permico)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Insert verified episode into data.js and rebuild syndication
+        env:
+          EPISODE_ID: ${{ github.event.client_payload.episode_id || inputs.episode_id }}
+        run: node .github/scripts/publish-episode-from-dispatch.mjs --episode "$EPISODE_ID"
+
+      - name: Commit and push updated blog files
+        run: |
+          git config user.name "colombia-fosil-bot"
+          git config user.email "colombia-fosil-bot@users.noreply.github.com"
+          git add data.js feed.xml blogger-import.xml articulos/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(blog): publicar artículo verificado ${{ github.event.client_payload.episode_id || inputs.episode_id }}"
+            git push
+          else
+            echo "No blog changes to commit."
+          fi
