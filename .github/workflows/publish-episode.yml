@@ -28,6 +28,8 @@ jobs:
       - name: Insert verified episode into data.js and rebuild syndication
         env:
           EPISODE_ID: ${{ github.event.client_payload.episode_id || inputs.episode_id }}
+          RECORD_JSON: ${{ github.event.client_payload.record_json || '' }}
+          COLOMBIA_FOSIL_TOKEN: ${{ secrets.COLOMBIA_FOSIL_TOKEN }}
         run: node .github/scripts/publish-episode-from-dispatch.mjs --episode "$EPISODE_ID"
 
       - name: Commit and push updated blog files

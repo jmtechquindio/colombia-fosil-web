@@ -1854,6 +1854,68 @@ export const blogPosts = [
       }
     ]
   },
+  {
+    "slug": "ep-12-triasico-payande",
+    "title": "Amonitas y bivalvos marinos del Triásico (Payandé)",
+    "seoTitle": "Amonitas y bivalvos marinos del Triásico (Payandé) | COLOMBIA FÓSIL",
+    "metaDescription": "Primeros registros marinos del Mesozoico en Colombia tras la fragmentación de Pangea, con bivalvos como Monotis y amonitas triásicos.",
+    "keywords": [
+      "Amonitas y bivalvos marinos del Triásico (Payandé)",
+      "Triásico",
+      "Formación Payandé",
+      "Colombia Fósil",
+      "Paleontología"
+    ],
+    "category": "Paleontología",
+    "statusBadge": "Registro verificado",
+    "publishedAt": "2026-12-19",
+    "readingTime": "3 min de lectura",
+    "period": "Triásico · Triásico Superior",
+    "region": "Payandé, Tolima · Colombia",
+    "coverImage": "/assets/blog/ceratites-triasico.jpg",
+    "coverAlt": "Amonitas y bivalvos marinos del Triásico (Payandé) — recurso ilustrativo contextual",
+    "coverCredit": "Wikimedia Commons · Amonita ceratítido triásico (referencia comparativa)",
+    "excerpt": "Primeros registros marinos del Mesozoico en Colombia tras la fragmentación de Pangea, con bivalvos como Monotis y amonitas triásicos.",
+    "factsSummary": [
+      {
+        "label": "Taxón / tema",
+        "value": "Amonitas y bivalvos marinos del Triásico (Payandé)"
+      },
+      {
+        "label": "Edad geológica",
+        "value": "Triásico · Triásico Superior"
+      },
+      {
+        "label": "Formación",
+        "value": "Formación Payandé"
+      },
+      {
+        "label": "Localidad",
+        "value": "Payandé, Tolima, Colombia"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Resumen científico verificado",
+        "paragraphs": [
+          "Primeros registros marinos del Mesozoico en Colombia tras la fragmentación de Pangea, con bivalvos como Monotis y amonitas triásicos."
+        ]
+      },
+      {
+        "heading": "Límites científicos y trazabilidad",
+        "paragraphs": [
+          "Toda escena animada o reconstrucción visual es un recurso artístico contextual; los datos provienen exclusivamente del registro verificado en el repositorio oficial de Colombia Fósil."
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "label": "Calendario Editorial Geológico — Colombia Fósil (pendiente de cotejo con fuente primaria) (2026)",
+        "url": "https://github.com/jmtechquindio/colombia-fosil"
+      }
+    ]
+  },
 ];
 
 export const blogPipelineQueue = [

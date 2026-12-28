@@ -36,10 +36,18 @@ async function loadRecord(episodeId, recordPath) {
   if (recordPath) {
     return JSON.parse(await fs.readFile(recordPath, 'utf8'));
   }
+  if (process.env.RECORD_JSON) {
+    return JSON.parse(process.env.RECORD_JSON);
+  }
   const url = `${RECORD_RAW_BASE}/${encodeURIComponent(episodeId)}.json`;
-  const res = await fetch(url);
+  const token = process.env.COLOMBIA_FOSIL_TOKEN || process.env.GH_TOKEN || '';
+  const headers = token ? { Authorization: `Bearer ${token}` } : {};
+  const res = await fetch(url, { headers });
   if (!res.ok) {
-    throw new Error(`Unable to fetch knowledge record from ${url}: HTTP ${res.status}`);
+    throw new Error(
+      `Unable to fetch knowledge record from ${url}: HTTP ${res.status}` +
+        (!token ? ' (missing COLOMBIA_FOSIL_TOKEN for private repo)' : '')
+    );
   }
   return res.json();
 }
@@ -167,10 +175,22 @@ if (record.editorialStatus !== 'verified') {
   );
 }
 
+const normalizeTitle = (s = '') =>
+  String(s)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim();
+
 const slug = LEGACY_SLUG_MAP[record.id] || record.id;
-const existing = blogPosts.find((p) => p.slug === slug || p.slug === record.id);
+const existing = blogPosts.find(
+  (p) =>
+    p.slug === slug ||
+    p.slug === record.id ||
+    (record.title && normalizeTitle(p.title) === normalizeTitle(record.title))
+);
 if (existing) {
-  console.log(`Episode '${slug}' already exists in data.js; skipping insertion.`);
+  console.log(`Episode '${slug}' already exists in data.js (slug='${existing.slug}'); skipping insertion.`);
 } else {
   const numMatch = String(record.id).match(/^ep-(\d{2})-/i);
   const epNum = numMatch ? numMatch[1] : '';

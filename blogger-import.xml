@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:gd="http://schemas.google.com/g/2005">
   <id>tag:blogger.com,1999:blog-colombiafosil</id>
-  <updated>2026-12-20T12:19:17.125Z</updated>
+  <updated>2026-12-28T01:56:09.758Z</updated>
   <title type="text">COLOMBIA FÓSIL</title>
   <generator version="1.0">Colombia Fósil Syndication</generator>
   <entry>
@@ -429,6 +429,36 @@
 &lt;li&gt;&lt;a href=&quot;https://github.com/jmtechquindio/colombia-fosil&quot;&gt;Calendario Editorial Geológico — Colombia Fósil (pendiente de cotejo con fuente primaria) (2026)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr /&gt;&lt;p&gt;&lt;em&gt;Publicado originalmente en &lt;a href=&quot;https://jmtechquindio.github.io/colombia-fosil-web/blog/ep-11-carbonifero-permico&quot;&gt;COLOMBIA FÓSIL&lt;/a&gt; — Ciencia con evidencia.&lt;/em&gt;&lt;/p&gt;</content>
+    <author><name>COLOMBIA FÓSIL</name></author>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-colombiafosil.post-ep-12-triasico-payande</id>
+    <published>2026-12-19T12:011:00-05:00</published>
+    <updated>2026-12-19T12:011:00-05:00</updated>
+    <category scheme="http://schemas.google.com/g/2005#kind" term="http://schemas.google.com/blogger/2008/kind#post" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Paleontología" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Amonitas y bivalvos marinos del Triásico (Payandé)" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Triásico" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Formación Payandé" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Colombia Fósil" />
+    <category scheme="http://www.blogger.com/atom/ns#" term="Paleontología" />
+    <title type="text">Amonitas y bivalvos marinos del Triásico (Payandé)</title>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://jmtechquindio.github.io/colombia-fosil-web/assets/blog/ceratites-triasico.jpg&quot; alt=&quot;Amonitas y bivalvos marinos del Triásico (Payandé) — recurso ilustrativo contextual&quot; /&gt;&lt;figcaption&gt;Wikimedia Commons · Amonita ceratítido triásico (referencia comparativa)&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;Primeros registros marinos del Mesozoico en Colombia tras la fragmentación de Pangea, con bivalvos como Monotis y amonitas triásicos.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;Ficha científica resumida&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Taxón / tema:&lt;/strong&gt; Amonitas y bivalvos marinos del Triásico (Payandé)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Edad geológica:&lt;/strong&gt; Triásico · Triásico Superior&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Formación:&lt;/strong&gt; Formación Payandé&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Localidad:&lt;/strong&gt; Payandé, Tolima, Colombia&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Resumen científico verificado&lt;/h2&gt;
+&lt;p&gt;Primeros registros marinos del Mesozoico en Colombia tras la fragmentación de Pangea, con bivalvos como Monotis y amonitas triásicos.&lt;/p&gt;
+&lt;h2&gt;Límites científicos y trazabilidad&lt;/h2&gt;
+&lt;p&gt;Toda escena animada o reconstrucción visual es un recurso artístico contextual; los datos provienen exclusivamente del registro verificado en el repositorio oficial de Colombia Fósil.&lt;/p&gt;
+&lt;h2&gt;Fuentes científicas y referencias DOI&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/jmtechquindio/colombia-fosil&quot;&gt;Calendario Editorial Geológico — Colombia Fósil (pendiente de cotejo con fuente primaria) (2026)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;&lt;p&gt;&lt;em&gt;Publicado originalmente en &lt;a href=&quot;https://jmtechquindio.github.io/colombia-fosil-web/blog/ep-12-triasico-payande&quot;&gt;COLOMBIA FÓSIL&lt;/a&gt; — Ciencia con evidencia.&lt;/em&gt;&lt;/p&gt;</content>
     <author><name>COLOMBIA FÓSIL</name></author>
   </entry>
 </feed>
